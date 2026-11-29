@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RF Acabamentos em Gesso Ltda. – Construção e Reformas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --soft:#F6F7F8; --surface:#FFFFFF; --ink:#1A1F2B; --muted:#6A707B; --line:#E6E8EB;
+  --brand:#4F5F33; --brand-ink:#FFFFFF; --accent:#4F5F33; --accent-ink:#FFFFFF; --gold:#47663f;
+  --ph1:#EEF0F2;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em}
+h1,h2{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.01em}
+h1{font-size:clamp(2.5rem,6.2vw,4.5rem)}
+h2{font-size:clamp(2rem,4.5vw,3rem)}
+h2::after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:16px}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+.muted{color:var(--muted)}
+
+/* Menu */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:40}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--surface);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.5rem;text-decoration:none;letter-spacing:.01em}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted)}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:500;padding:14px 28px;border-radius:2px;text-decoration:none;background:var(--accent);color:var(--accent-ink);letter-spacing:.02em;border:1px solid var(--accent)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer}
+
+/* Foto principal */
+.ph{background:var(--ph1);border-radius:2px;overflow:hidden}
+.ph img{display:block;width:100%;height:420px;object-fit:cover}
+
+/* Início */
+.hero{padding-top:48px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.quote{background:var(--soft);border:1px solid var(--line);border-radius:2px;padding:28px;margin-top:32px}
+.quote h3{margin-bottom:12px}
+.quote .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:.9rem;font-weight:600;margin-bottom:4px}
+input,textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:11px 12px;margin-bottom:12px}
+textarea{min-height:90px;resize:vertical}
+
+/* Serviços */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:32px 28px}
+.card .ico{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-size:1.15rem;margin-bottom:18px;filter:grayscale(1)}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+
+/* Projetos: todas as fotos com a mesma altura, cortadas sem esticar */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:280px;object-fit:cover;border-radius:2px;background:var(--ph1)}
+.gallery figure:nth-child(1){grid-column:span 2}
+.gallery figcaption{font-size:.92rem;color:var(--muted);margin-top:8px}
+
+/* Sobre */
+.about{background:var(--soft);border-block:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stat{background:var(--surface);border-radius:2px;padding:26px 22px;border:1px solid var(--line)}
+.stat strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:3rem;font-weight:500;color:var(--ink);line-height:1.05}
+.stat span{color:var(--muted);font-size:.93rem}
+
+/* Contato */
+.contact-list{list-style:none;margin:24px 0 0;padding:0;max-width:560px}
+.contact-list li{padding:14px 0;border-bottom:1px solid var(--line)}
+.contact-list b{display:block;font-size:.9rem;color:var(--muted);font-weight:600}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:820px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .grid3,.gallery{grid-template-columns:1fr 1fr}
+  .ph img{height:260px}
+  .gallery img{height:220px}
+  .menu-toggle{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:64px;background:var(--surface);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 20px}
+  nav ul.open{display:flex}
+  nav li a{display:block;padding:12px 0}
+}
+@media (max-width:520px){
+  .grid3,.gallery{grid-template-columns:1fr}
+  .gallery figure:nth-child(1){grid-column:auto}
+  .quote .row{grid-template-columns:1fr}
+  section{padding:52px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio">RF <span>Acabamentos</span></a>
+    <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav aria-label="Principal">
+      <ul id="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#sobre">Sobre a empresa</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- INÍCIO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Seu projeto bem feito, do orçamento à entrega.</h1>
+      <p class="muted">Construção, reformas e manutenção com equipe própria, prazo combinado e acompanhamento em cada etapa.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#orcamento">Pedir orçamento</a>
+        <a class="btn alt" href="#projetos">Ver projetos</a>
+      </div>
+      <div class="quote" id="orcamento">
+        <h3>Solicite seu orçamento</h3>
+        <div class="row">
+          <div><label for="nome">Nome</label><input id="nome" autocomplete="name"></div>
+          <div><label for="tel">Telefone</label><input id="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <label for="tipo">Tipo de serviço</label>
+        <select id="tipo">
+          <option>Parede de Drywall</option><option>Gesso liso</option><option>Gesso Drywall</option><option>Forro PVC</option><option>Parede Eucatex</option><option>Forro removível</option><option>Moldura de gesso</option><option>Perfil de LED</option><option>Outro</option>
+        </select>
+        <label for="msg">Conte o que você precisa</label>
+        <textarea id="msg"></textarea>
+        <button class="btn" id="enviar" type="button">Enviar pelo WhatsApp</button>
+      </div>
+    </div>
+    <div class="ph"><img src="img/capa1.jpeg" alt="Sancas com perfil de LED"></div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap">
+    <h2>Serviços</h2>
+    <div class="grid3">
+      <article class="card"><div class="ico" aria-hidden="true">🏗️</div><h3>Construção</h3><p>Casas, galpões e ampliações.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🔨</div><h3>Parede de Drywall</h3><p>Construção de paredes e divisórias em drywall, oferecendo ótimo aproveitamento de espaço e acabamento.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🏠</div><h3>Gesso, Gesso liso</h3><p>Instalação e acabamento de gesso em ambientes residenciais e comerciais.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🔨</div><h3>Gesso Drywall</h3><p>Instalação e acabamento de gesso drywall em ambientes residenciais e comerciais com praticidade, versatilidade e ótimo acabamento.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🛠️</div><h3>Forro PVC</h3><p>Instalação de forros de PVC resistentes, práticos e de fácil manutenção.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🚧</div><h3>Parede Eucatex</h3><p>Montagem de divisórias em Eucatex, ideais para organizar e dividir espaços com praticidade.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🔧</div><h3>Forro Removível</h3><p>Instalação de forros removíveis, facilitando o acesso à parte elétrica e às instalações internas.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">🏯</div><h3>Moldura de Gesso</h3><p>Instalação de molduras decorativas que valorizam e dão elegância aos ambientes.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true">💡</div><h3>Perfil de LED</h3><p>Instalação de perfis de LED para iluminação moderna, sofisticada e funcional.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS EM FOTOS -->
+<section id="projetos">
+  <div class="wrap">
+    <h2>Projetos em fotos</h2>
+    <div class="gallery">
+      <figure>
+        <img src="img/projeto1.jpeg" alt="Forro de drywall" loading="lazy">
+        <figcaption>Forro Drywall</figcaption>
+      </figure>
+      <figure>
+        <img src="img/projeto2.jpeg" alt="Estrutura para forro de drywall" loading="lazy">
+        <figcaption>Estrutura finalizada para colocar forro de drywall</figcaption>
+      </figure>
+      <figure>
+        <img src="img/projeto3.jpeg" alt="Forro de gesso drywall" loading="lazy">
+        <figcaption>Forro de gesso drywall</figcaption>
+      </figure>
+      <figure>
+        <img src="img/projeto4.jpeg" alt="Sancas com perfil de LED" loading="lazy">
+        <figcaption>Sancas com perfil de LED</figcaption>
+      </figure>
+      <figure>
+        <img src="img/projeto6.jpeg" alt="Dispensa de gesso drywall com perfil de LED" loading="lazy">
+        <figcaption>Dispensa de gesso drywall com perfil de LED</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE A EMPRESA -->
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div>
+      <h2>Sobre a empresa</h2>
+      <p>Somos uma empresa familiar que começou com uma pequena equipe e hoje atende clientes residenciais e comerciais em toda a região.</p>
+      <p>Trabalhamos com orçamento detalhado, cronograma claro e materiais de qualidade. Nosso compromisso é entregar a obra no prazo combinado.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>+20</strong><span>anos de experiência</span></div>
+      <div class="stat"><strong>15</strong><span>funcionários</span></div>
+      <div class="stat"><strong>20.000+</strong><span>obras entregues</span></div>
+      <div class="stat"><strong>99%</strong><span>clientes satisfeitos</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap">
+    <h2>Informações de contato</h2>
+    <ul class="contact-list">
+      <li><b>Telefone</b><a href="tel:+5519982430100">(19) 98243-0100</a></li>
+      <li><b>WhatsApp</b><a href="https://wa.me/5519982430100">(19) 98243-0100</a></li>
+      <li><b>Endereço</b>Campinas/SP</li>
+      <li><b>Horário</b>Segunda a sexta, 8h às 18h; sábado, 8h às 12h</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 RF Acabamentos em Gesso LTDA. Todos os direitos reservados. CNPJ 42.308.504/0001-13</div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'), menu=document.getElementById('menu');
+  btn.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open);
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  });
+  document.getElementById('enviar').addEventListener('click',function(){
+    var n=document.getElementById('nome').value.trim(),
+        t=document.getElementById('tel').value.trim(),
+        s=document.getElementById('tipo').value,
+        m=document.getElementById('msg').value.trim();
+    if(!n||!m){alert('Preencha seu nome e descreva o que você precisa.');return;}
+    var texto='Olá! Quero um orçamento.\nNome: '+n+'\nTelefone: '+t+'\nServiço: '+s+'\n'+m;
+    window.open('https://wa.me/5519982430100?text='+encodeURIComponent(texto),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
